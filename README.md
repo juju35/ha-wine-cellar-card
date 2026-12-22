@@ -136,8 +136,8 @@ entity: sensor.wine_inventory
 | `action` | string | | Both: an action that answers with the bottles, asked again every 30 minutes and when `entity` changes |
 | `action_data` | object | | Both, YAML only: the data sent with `action` |
 | `bottles` | list | | Both, YAML only: the bottles by hand; wins over `entity` and `action` |
-| `fields` | object | | Both, YAML only: the names of the fields in your inventory (`name`, `vintage`, `quantity`, `from`, `to`, `color`, `region`, `rack`, `place`, `id`) |
-| `racks` | list | from the bottles | Both, YAML only: the size of each rack (`name`, `rows`, `columns`) |
+| `fields` | object | | Both, YAML only: the names of the fields in your inventory ([below](#fields-of-a-bottle)) |
+| `racks` | list | from the bottles | Both, YAML only: the size of each rack (`name`, `rows` up to 26, `columns` up to 99) |
 | `open_action` | object | | Both, YAML only: what *Opened* calls (`action`, `data`; `{field}` is replaced by the bottle's) |
 | `temperature` | string | | Both: the temperature sensor |
 | `temperature_max` | number | `16` °C | Both: too warm above it |
@@ -155,6 +155,41 @@ entity: sensor.wine_inventory
 | `illustration_theme` | string | `auto` | Both: `auto` (follows the Home Assistant theme: night with a dark theme, day with a light theme), `day` or `night` |
 | `zoom` | boolean | `true` | Mini card: the zoom button |
 | `language` | string | Home Assistant's | Advanced: one of the [languages](#translations) |
+
+### Fields of a bottle
+
+Whatever the case and the separators (`Drink_Until`, `drinkUntil`…), these names are recognised in an inventory and in `bottles`. For another name, `fields` says which field to read:
+
+```yaml
+type: custom:wine-cellar-card
+entity: sensor.my_cellar
+fields:
+  name: libelle
+  from: apogee_debut
+  to: apogee_fin
+```
+
+| Field | Recognised names | Used for |
+|---|---|---|
+| `name` | `wine`, `wine_name`, `name`, `title`, `label` | The wine (a bottle without a name is left out) |
+| `vintage` | `vintage`, `year` | The vintage |
+| `quantity` | `quantity`, `qty`, `count`, `bottles`, `stock`, `amount` | How many, 1 when left out |
+| `from` | `begin_consume`, `drink_from`, `drink_after`, `window_start`, `maturity_from`, `from`… | The first year to drink it |
+| `to` | `end_consume`, `drink_until`, `drink_by`, `drink_before`, `window_end`, `maturity_to`, `until`, `to`… | The last year to drink it |
+| `color` | `color`, `colour`, `type`, `category`, `wine_type` | The colour of the bottle |
+| `region` | `appellation`, `region`, `subregion`, `country` | The line under the name |
+| `rack` | `rack`, `rack_name`, `cabinet`, `location`, `storage`, `cellar`, `zone` | The rack |
+| `place` | `bin`, `slot`, `position`, `place`, `spot` | The slot: `B3` (row B, column 3) or `2/3` |
+| `id` | `id`, `bottle_id`, `barcode`, `iwine`, `uuid` | Which bottle *Opened* is about |
+
+### Status
+
+| Status | When |
+|---|---|
+| Too warm, too cold, too dry | A sensor of the cellar is past its limit: shown before the rest |
+| To drink | Bottles are at their best, in their last year or past it |
+| Nothing ready | Every bottle is to keep longer |
+| All good | The inventory has no drinking dates |
 
 ## Screenshots
 
