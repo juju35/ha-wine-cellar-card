@@ -1,0 +1,27 @@
+{
+  "name": "ha-wine-cellar-card",
+  "version": "1.0.0",
+  "description": "Illustrated Lovelace card for Home Assistant: a wine cellar with the bottles to open first, where they lie on the plan of their rack, and the climate of the cellar.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juju35/ha-wine-cellar-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juju35/ha-wine-cellar-card/issues"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs && node --check dist/ha-wine-cellar-card.js",
+    "test": "node --test test/*.test.mjs",
+    "screenshots": "npm run build && node scripts/screenshots/wine-cellar.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "acorn": "^8.19.2",
+    "css-tree": "^3.2.1",
+    "playwright": "^1.66.0"
+  }
+}

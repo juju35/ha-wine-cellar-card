@@ -1,0 +1,13 @@
+# Changelog
+
+## 1.0.0 - 2026-12-22
+
+### Features
+- **Wine Cellar Card** (`custom:wine-cellar-card`): a wine cellar, illustrated. The bottles to **open first**, the ones ready now, the ones to keep longer, by their drinking dates.
+- **The plan of each rack**, opened from the place of a bottle: a circle a slot, ringed by when to drink it.
+- **Any inventory**: an entity's attribute, an action that answers with the bottles, or a list in YAML; the usual field names are recognised.
+- **Opened**: a confirmed button calling an action of yours (`open_action`).
+- **The climate**: temperature, humidity and door, with limits to set.
+- **Illustrated header**: a vaulted cellar with its rack and barrels, reddening when it is too warm; night with a dark theme.
+- **Wine Cellar Mini Card** (`custom:wine-cellar-mini-card`): the header and three figures, with a zoom to the full card.
+- Visual editor for both cards, light and dark themes, 22 languages.
