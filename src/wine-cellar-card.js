@@ -318,7 +318,7 @@ class WineCellarCard extends ScCard {
 
   _bindAfter(root) {
     const on = (sel, fn) => {
-      for (const el of root.querySelectorAll(sel) || []) el.addEventListener("click", () => fn(el.dataset));
+      for (const el of root.querySelectorAll(sel) || []) rcOn(el, "click", () => fn(el.dataset));
     };
     const set = (values) => {
       Object.assign(this, values);
@@ -332,7 +332,7 @@ class WineCellarCard extends ScCard {
     on("[data-cancel]", () => set({ _ask: null }));
     on("[data-open]", (d) => this._openBottle(d.open));
     for (const el of root.querySelectorAll("[data-slot]") || [])
-      el.addEventListener("keydown", (ev) => {
+      rcOn(el, "keydown", (ev) => {
         if (ev.key !== "Enter" && ev.key !== " ") return;
         ev.preventDefault();
         set({ _sel: el.dataset.slot, _ask: null });
