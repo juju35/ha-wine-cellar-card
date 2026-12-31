@@ -12,6 +12,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-wine-cellar-card/main/images/icon.svg" alt="Wine Cellar Card" width="120"></p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-wine-cellar-card">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 <p align="center">
   <a href="https://www.cellartracker.com"><img src="https://raw.githubusercontent.com/juju35/ha-wine-cellar-card/main/images/wine_cellar.png" alt="CellarTracker" height="48"></a>&nbsp;&nbsp;
   <a href="https://www.home-assistant.io"><img src="https://raw.githubusercontent.com/juju35/ha-wine-cellar-card/main/images/home_assistant.png" alt="Home Assistant" height="48"></a>
