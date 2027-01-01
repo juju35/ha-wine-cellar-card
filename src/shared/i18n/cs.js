@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Zobrazit plán regálů",
     st_offline: "Nedostupné",
     ed_show_subtitle: "Zobrazit podnadpis",
+    ed_animations: "Animace",
     ed_illustration: "Ilustrovaná hlavička",
     ed_illustration_theme: "Motiv ilustrace",
     ed_theme_auto: "Automaticky (motiv Home Assistant)",

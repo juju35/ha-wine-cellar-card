@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Rādīt plauktu plānu",
     st_offline: "Nav pieejams",
     ed_show_subtitle: "Rādīt apakšvirsrakstu",
+    ed_animations: "Animācijas",
     ed_illustration: "Ilustrēta galvene",
     ed_illustration_theme: "Ilustrācijas tēma",
     ed_theme_auto: "Automātiski (Home Assistant tēma)",

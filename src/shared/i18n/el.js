@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Εμφάνιση του σχεδίου ραφιών",
     st_offline: "Μη διαθέσιμο",
     ed_show_subtitle: "Εμφάνιση υπότιτλου",
+    ed_animations: "Κινούμενα σχέδια",
     ed_illustration: "Εικονογραφημένη κεφαλίδα",
     ed_illustration_theme: "Θέμα εικονογράφησης",
     ed_theme_auto: "Αυτόματο (θέμα Home Assistant)",

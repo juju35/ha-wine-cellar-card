@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Visa hyllplanen",
     st_offline: "Ej tillgänglig",
     ed_show_subtitle: "Visa underrubrik",
+    ed_animations: "Animationer",
     ed_illustration: "Illustrerad rubrik",
     ed_illustration_theme: "Illustrationstema",
     ed_theme_auto: "Automatiskt (Home Assistant-tema)",

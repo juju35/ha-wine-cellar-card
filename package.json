@@ -1,6 +1,6 @@
 {
   "name": "ha-wine-cellar-card",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "Illustrated Lovelace card for Home Assistant: a wine cellar with the bottles to open first, where they lie on the plan of their rack, and the climate of the cellar.",
   "repository": {
     "type": "git",

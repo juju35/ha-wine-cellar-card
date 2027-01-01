@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Regalplan anzeigen",
     st_offline: "Nicht verfügbar",
     ed_show_subtitle: "Untertitel anzeigen",
+    ed_animations: "Animationen",
     ed_illustration: "Illustrierte Kopfzeile",
     ed_illustration_theme: "Illustrationsthema",
     ed_theme_auto: "Automatisch (Home-Assistant-Thema)",

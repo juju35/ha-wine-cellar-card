@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Afficher le plan des casiers",
     st_offline: "Indisponible",
     ed_show_subtitle: "Afficher le sous-titre",
+    ed_animations: "Animations",
     ed_illustration: "En-tête illustré",
     ed_illustration_theme: "Thème de l'illustration",
     ed_theme_auto: "Automatique (thème de Home Assistant)",

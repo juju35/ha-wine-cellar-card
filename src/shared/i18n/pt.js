@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Mostrar a planta das prateleiras",
     st_offline: "Indisponível",
     ed_show_subtitle: "Mostrar o subtítulo",
+    ed_animations: "Animações",
     ed_illustration: "Cabeçalho ilustrado",
     ed_illustration_theme: "Tema da ilustração",
     ed_theme_auto: "Automático (tema do Home Assistant)",

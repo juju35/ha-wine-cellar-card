@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Afișează planul rafturilor",
     st_offline: "Indisponibil",
     ed_show_subtitle: "Afișează subtitlul",
+    ed_animations: "Animații",
     ed_illustration: "Antet ilustrat",
     ed_illustration_theme: "Tema ilustrației",
     ed_theme_auto: "Automat (tema Home Assistant)",

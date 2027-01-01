@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Rekkenplan tonen",
     st_offline: "Niet beschikbaar",
     ed_show_subtitle: "Ondertitel tonen",
+    ed_animations: "Animaties",
     ed_illustration: "Geïllustreerde koptekst",
     ed_illustration_theme: "Thema van de illustratie",
     ed_theme_auto: "Automatisch (Home Assistant-thema)",

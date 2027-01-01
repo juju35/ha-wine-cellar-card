@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Прикажи план полица",
     st_offline: "Недоступно",
     ed_show_subtitle: "Прикажи поднаслов",
+    ed_animations: "Анимације",
     ed_illustration: "Илустровано заглавље",
     ed_illustration_theme: "Тема илустрације",
     ed_theme_auto: "Аутоматски (тема Home Assistant-а)",

@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Show the rack plan",
     st_offline: "Unavailable",
     ed_show_subtitle: "Show the subtitle",
+    ed_animations: "Animations",
     ed_illustration: "Illustrated header",
     ed_illustration_theme: "Illustration theme",
     ed_theme_auto: "Automatic (Home Assistant theme)",

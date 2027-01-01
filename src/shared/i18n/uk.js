@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Показувати план стелажів",
     st_offline: "Недоступно",
     ed_show_subtitle: "Показувати підзаголовок",
+    ed_animations: "Анімації",
     ed_illustration: "Ілюстрований заголовок",
     ed_illustration_theme: "Тема ілюстрації",
     ed_theme_auto: "Автоматично (тема Home Assistant)",
