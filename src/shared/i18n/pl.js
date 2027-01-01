@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Pokaż plan regałów",
     st_offline: "Niedostępne",
     ed_show_subtitle: "Pokaż podtytuł",
+    ed_animations: "Animacje",
     ed_illustration: "Ilustrowany nagłówek",
     ed_illustration_theme: "Motyw ilustracji",
     ed_theme_auto: "Automatyczny (motyw Home Assistant)",

@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Prikaži načrt regalov",
     st_offline: "Ni na voljo",
     ed_show_subtitle: "Prikaži podnaslov",
+    ed_animations: "Animacije",
     ed_illustration: "Ilustrirana glava",
     ed_illustration_theme: "Tema ilustracije",
     ed_theme_auto: "Samodejno (tema Home Assistant)",

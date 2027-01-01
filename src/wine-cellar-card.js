@@ -56,7 +56,7 @@ class WineCellarCard extends ScCard {
   static i18n = WI_I18N;
   static tones = { ready: "green", ok: "green", last: "amber", warm: "red", cold: "blue", dry: "amber" };
   static refresh = WI_REFRESH;
-  static defaults = { illustration: true, illustration_theme: "auto", show_subtitle: true, show_climate: true, show_racks: true };
+  static defaults = { illustration: true, animations: true, illustration_theme: "auto", show_subtitle: true, show_climate: true, show_racks: true };
 
   // A few bottles of its own, for the card picker.
   static getStubConfig() {
@@ -375,7 +375,7 @@ const wiSchema = (booleans) => (lang) => [
   { name: "door", selector: { entity: { domain: "binary_sensor" } } },
   { name: "title", selector: { text: {} } },
   { name: "navigation_path", selector: { navigation: {} } },
-  ...rcBooleans("show_title", "show_subtitle", "illustration", "show_climate", "show_racks", ...booleans),
+  ...rcBooleans("show_title", "show_subtitle", "illustration", "animations", "show_climate", "show_racks", ...booleans),
   {
     name: "illustration_theme",
     selector: { select: { mode: "dropdown", options: ["auto", "day", "night"].map((value) => ({ value, label: rcT(WI_I18N, lang, `ed_theme_${value}`) })) } },

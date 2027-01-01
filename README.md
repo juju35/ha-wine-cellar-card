@@ -155,6 +155,7 @@ entity: sensor.wine_inventory
 | `show_racks` | boolean | `true` | Both: the places and the plan of the racks |
 | `navigation_path` | string | | Both: a tap on the header opens this dashboard path |
 | `illustration` | boolean | `true` | Both: the illustrated header (`false`: the classic header) |
+| `animations` | boolean | `true` | Both: the animations and the transitions: `false` stops everything that moves in this card, as the reduced motion setting of the system does for all of them |
 | `illustration_theme` | string | `auto` | Both: `auto` (follows the Home Assistant theme: night with a dark theme, day with a light theme), `day` or `night` |
 | `zoom` | boolean | `true` | Mini card: the zoom button |
 | `language` | string | Home Assistant's | Advanced: one of the [languages](#translations) |

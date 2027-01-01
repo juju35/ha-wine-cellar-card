@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Mostrar el plano de los botelleros",
     st_offline: "No disponible",
     ed_show_subtitle: "Mostrar el subtítulo",
+    ed_animations: "Animaciones",
     ed_illustration: "Cabecera ilustrada",
     ed_illustration_theme: "Tema de la ilustración",
     ed_theme_auto: "Automático (tema de Home Assistant)",

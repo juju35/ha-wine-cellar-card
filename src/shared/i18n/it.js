@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Mostra la mappa degli scaffali",
     st_offline: "Non disponibile",
     ed_show_subtitle: "Mostra il sottotitolo",
+    ed_animations: "Animazioni",
     ed_illustration: "Intestazione illustrata",
     ed_illustration_theme: "Tema dell'illustrazione",
     ed_theme_auto: "Automatico (tema di Home Assistant)",

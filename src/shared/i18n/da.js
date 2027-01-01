@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Vis reolplanen",
     st_offline: "Utilgængelig",
     ed_show_subtitle: "Vis undertitel",
+    ed_animations: "Animationer",
     ed_illustration: "Illustreret overskrift",
     ed_illustration_theme: "Illustrationstema",
     ed_theme_auto: "Automatisk (Home Assistant-tema)",

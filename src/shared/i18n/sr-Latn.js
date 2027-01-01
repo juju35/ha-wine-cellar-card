@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Prikaži plan polica",
     st_offline: "Nedostupno",
     ed_show_subtitle: "Prikaži podnaslov",
+    ed_animations: "Animacije",
     ed_illustration: "Ilustrovano zaglavlje",
     ed_illustration_theme: "Tema ilustracije",
     ed_theme_auto: "Automatski (tema Home Assistant-a)",

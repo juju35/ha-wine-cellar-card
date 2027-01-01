@@ -88,6 +88,7 @@ export default {
     ed_show_racks: "Állványok rajzának megjelenítése",
     st_offline: "Nem elérhető",
     ed_show_subtitle: "Alcím megjelenítése",
+    ed_animations: "Animációk",
     ed_illustration: "Illusztrált fejléc",
     ed_illustration_theme: "Illusztráció témája",
     ed_theme_auto: "Automatikus (Home Assistant téma)",
